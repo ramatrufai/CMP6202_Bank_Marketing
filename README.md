@@ -185,8 +185,3 @@ Dataset DOI: https://doi.org/10.24432/C5K306
 
 Dataset URL: https://archive.ics.uci.edu/dataset/222/bank+marketing
 
-## 13. Generative AI Declaration
-
-Generative AI tools were used as an aid during the development of this project for learning support, code explanations, debugging assistance and support with report preparation.
-
-The dataset selection, execution of the analysis, evaluation of the models and review of the results were undertaken as part of the project work. The use of Generative AI is acknowledged in accordance with the university's requirements.
